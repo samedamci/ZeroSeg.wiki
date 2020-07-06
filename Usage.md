@@ -16,7 +16,7 @@ b_right = Button("right")
 
 while True:
     if b_left.pressed():
-        screen.write_text(1, "TRUE")
-    else:
-        screen.write_text(2, "FALSE")
+        screen.write_text(1, "LEFT")
+    elif b_right.pressed():
+        screen.write_text(1, "RIGHT")
 ```
