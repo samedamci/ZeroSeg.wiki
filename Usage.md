@@ -44,10 +44,37 @@ Returns: `bool`.
 
 # `screen` Object Methods
 ### `clear()`
-
 Clear all displayed content on screen.
-
 #### Example usage
 ```py
 screen.clear()
 ```
+---------
+### `brightness()`
+Change screen brightness.
+#### Example usage
+```py
+screen.brightness(7)
+```
+#### Arguments
+* `intensity: int` \
+Accepted values: `int` 0 - 15. 
+---------
+### `write_char()`
+Print any character (`str`) on any position.
+#### Example usage
+```py
+screen.write_char("A")
+```
+#### Arguments
+* `char: str` \
+Accepted values: any `str` character. \
+Default value: `None`.
+* `position: int` \
+Accepted: values: `int` 1 - 8.
+* `dot: bool` \
+Show dot next to character. \
+Default value: `False`.
+* `redraw: bool` \
+Force a redraw of all buffer items. \
+Default value: `True`.
