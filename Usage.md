@@ -89,7 +89,7 @@ screen.write_number(1)
 * `value: float` \
 Accepted values: any `float` number (will be displayed as rounded `int`).
 * `base: int` \
-Default value: 10. \
+Default value: 10. 
 * `decimal_places: int` \
 Number of places after comma. \
 Default value: 1.
