@@ -4,7 +4,7 @@ pip install --user ZeroSeg-Improved
 ```
 
 # From source (development)
-+ Install required dev dependencies to build package.
++ Install required dev dependencies to build package. \
 **Debian**
 ```shell
 sudo apt install git build-essential python-dev python-pip
