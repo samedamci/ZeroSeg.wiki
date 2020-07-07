@@ -92,7 +92,7 @@ Accepted values: any `float` number (will be displayed as rounded `int`).
 Default value: 10. \
 * `decimal_places: int` \
 Number of places after comma. \
-Default value: 1. \
+Default value: 1.
 * `zero_pad: bool` \
 Fill padding with zeros. \
 Default value: `False`.
