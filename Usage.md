@@ -78,3 +78,24 @@ Default value: `False`.
 * `redraw: bool` \
 Force a redraw of all buffer items. \
 Default value: `True`.
+---------
+### `write_number()`
+Similar to `write_char()` but for numbers.
+#### Example usage
+```py
+screen.write_number(1)
+```
+#### Arguments
+* `value: float` \
+Accepted values: any `float` number (will be displayed as rounded `int`).
+* `base: int` \
+Default value: 10. \
+* `decimal_places: int` \
+Number of places after comma. \
+Default value: 1. \
+* `zero_pad: bool` \
+Fill padding with zeros. \
+Default value: `False`.
+* `left_justify: bool` \
+Justify to left part of screen. \
+Default value: `False`.
