@@ -3,4 +3,5 @@
 ## Table of Context
 1. [Installation](./installation)
 2. [Documentation](./documentation)
-2. [Examples](./examples)
+3. [Examples](./examples)
+4. [External resources](./external-resources)
