@@ -109,4 +109,3 @@ Transitions the text message from left-to-right.
 Accepted values: any `str`.
 * `delay: float` \
 Delay between "slides".
-A
