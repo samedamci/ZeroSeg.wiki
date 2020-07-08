@@ -1,5 +1,4 @@
-# Coding Basics
-## Imports
+# Imports
 Recommended way to import modules:
 ```py
 from ZeroSeg import screen, Button
