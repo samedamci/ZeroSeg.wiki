@@ -5,6 +5,6 @@
 2. [Documentation](./documentation)
     + [Imports](./documentation#imports)
     + [Classes](./documentation#classes)
-    + [Methods](./documentation#methods)
+    + [`screen` Object Methods](./documentation#screen-object-methods)
 3. [Examples](./examples)
-4. [External resources](./external-resources)
+4. [External Resources](./external-resources)
