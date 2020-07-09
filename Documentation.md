@@ -101,6 +101,18 @@ Outputs the text as near as possible.
 * `text: str` \
 Accepted values: any `str` not longer than 8 characters.
 ---------
+### `write_blinking_text()`
+Similar to `write_text()` method but blinks message with specified time delays and times. 
+#### Arguments
+* `text: str` \
+Accepted values: any `str` not longer than 8 characters.
+* `delay_hide: float` \
+Default value: `0.4`.
+* `delay_show: float` \
+Default value: `0.4`.
+* `stop_after: int` \
+Default value: `5`.
+---------
 ### `show_message()`
 Transitions the text message from left-to-right.
 #### Arguments
